@@ -28,5 +28,5 @@ plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }
 
-rootProject.name = "OpenGL-Error-Suppressor"
+rootProject.name = "opengl-error-suppressor"
 include("common", "fabric", "forge", "neoforge")
