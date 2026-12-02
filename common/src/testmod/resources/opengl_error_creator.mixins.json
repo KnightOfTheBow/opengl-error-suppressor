@@ -4,5 +4,5 @@
   "package": "archer.openglerrorcreator.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": ["MinecraftMixin", "OptionsMixin"],
-  "injectors": {"defaultRequire": 2 }
+  "injectors": {"defaultRequire": 1 }
 }

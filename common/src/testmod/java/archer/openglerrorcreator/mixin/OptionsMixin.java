@@ -20,14 +20,14 @@ public class OptionsMixin {
     @Shadow
     private PreferredGraphicsApi preferredGraphicsBackendFromStartup;
 
-    @Inject(method = "load()V", at = @At("TAIL"), require = 1)
+    @Inject(method = "load()V", at = @At("TAIL"))
     public void load(CallbackInfo info) {
         preferredGraphicsBackend.set(PreferredGraphicsApi.OPENGL);
         preferredGraphicsBackendFromStartup = PreferredGraphicsApi.OPENGL;
     }
 
     // Reverts any change away from the Vulkan backend
-    @Inject(method = "preferredGraphicsBackend", at = @At("HEAD"), require = 1)
+    @Inject(method = "preferredGraphicsBackend", at = @At("HEAD"))
     private void preferredGraphicsBackend(CallbackInfoReturnable<OptionInstance<PreferredGraphicsApi>> info) {
         if (preferredGraphicsBackend.get() != PreferredGraphicsApi.OPENGL) preferredGraphicsBackend.set(PreferredGraphicsApi.OPENGL);
     }
