@@ -26,7 +26,7 @@ loom {
         named("client") {
             client()
             displayName.set("Fabric Client")
-            runDirectory.set(layout.projectDirectory.dir("runs/client"))
+            runDirectory.set(runConfig.runsDir("client"))
             systemProperties.put("fabric.log.level", "debug")
             sourceSet.set("testmod")
             generateRunConfig.set(true)

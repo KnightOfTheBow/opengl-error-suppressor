@@ -33,7 +33,7 @@ minecraft {
     mappings("official", libs.versions.minecraft.get())
     runs {
         register("client") {
-            workingDir.convention(layout.projectDirectory.dir("runs/client"))
+            workingDir.convention(runConfig.runsDir("client"))
             systemProperty("forge.logging.console.level", "debug")
             systemProperty("forge.logging.markers", "REGISTRIES")
             args(

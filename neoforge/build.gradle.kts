@@ -25,7 +25,7 @@ neoForge {
         register("client") {
             client()
             ideName.convention("NeoForge Client ($path)")
-            gameDirectory.convention(layout.projectDirectory.dir("runs/client"))
+            gameDirectory.convention(runConfig.runsDir("client"))
             logLevel.set(DEBUG)
             systemProperty("forge.logging.markers", "REGISTRIES")
             sourceSet.set(sourceSets.named("testmod").get())

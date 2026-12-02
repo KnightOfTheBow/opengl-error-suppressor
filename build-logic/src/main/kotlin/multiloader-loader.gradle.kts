@@ -13,6 +13,9 @@ placeholderExpansion {
     fromGradleProperties("mod_id", "version", "license", "mod_name", "description", "author", "website", "issue_tracker", "testmod_id", "minimum_minecraft_version", "update_json")
 }
 
+val runConfig = extensions.create<RunConfigurationExtension>("runConfig")
+runConfig.runsDirectory.convention(isolated.rootProject.projectDirectory.dir("runs"))
+
 @Suppress("UNCHECKED_CAST")
 val multiloaderTypeAttribute = extensions.extraProperties["multiloaderTypeAttribute"] as Attribute<String>
 
