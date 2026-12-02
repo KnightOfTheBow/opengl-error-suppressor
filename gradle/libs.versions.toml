@@ -7,7 +7,7 @@ tomlparser = "3.9.0"
 # :common / Mixins
 vanillagradle = "0.3.2"
 mixin = "0.8.7"
-mixinextras  = "0.5.5"
+mixinextras = "0.5.5"
 
 # :fabric
 fabricloom = "1.19-SNAPSHOT"
@@ -15,12 +15,12 @@ fabricloader = "0.19.5"
 modmenu = "21.0.1"
 
 # :forge
-forgegradle = "7.0.40"
+forgegradle = "7.0.41"
 jarjar = "0.2.3"
 forge = "66.0.0"
 
 # :neoforge
-moddevgradle = "2.0.148"
+moddevgradle = "2.0.149"
 neoforge = "26.3.0.76"
 
 [libraries]
