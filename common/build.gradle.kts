@@ -1,3 +1,5 @@
+import org.spongepowered.gradle.vanilla.task.DecompileJarTask
+
 plugins {
     id("multiloader-base")
     alias(libs.plugins.vanillagradle)
@@ -57,6 +59,8 @@ dependencies {
     annotationProcessor(libs.commonmixinextras)
 }
 
-tasks.named("decompile") {
+tasks.named<DecompileJarTask>("decompile") {
+    // Cap threads so they don't eat all allocated memory at once, which causes decompile failures.
+    extraFernFlowerArgs.put("thr", "3")
     notCompatibleWithConfigurationCache("Invocation of 'Task.project' at execution time.")
 }
