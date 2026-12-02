@@ -101,6 +101,9 @@ tasks.named<JavaCompile>("compileTestmodJava") {
     dependsOn(configurations.named("commonTestmodJava"))
 }
 
+tasks.withType<Jar>().configureEach {
+    destinationDirectory.set(rootProject.layout.buildDirectory.dir("libs"))
+}
 tasks.named<Jar>("sourcesJar") {
     from(configurations.named("commonSources"))
 }

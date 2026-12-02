@@ -36,10 +36,7 @@ The mod is officially available to download on the following sites:
         ```bash
         ./gradlew testmodJar
         ```
-3. Grab the compiled `.jar` files from each loader's output folder:
-   - `fabric/build/libs/`
-   - `forge/build/libs/`
-   - `neoforge/build/libs/`
+3. Grab the compiled `.jar` files from `build/libs`.
 
 ## License & Attribution
 This mod is licensed under the [MIT License](LICENSE).
