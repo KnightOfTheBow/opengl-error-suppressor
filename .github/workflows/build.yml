@@ -2,8 +2,25 @@ name: build
 
 on:
   push:
+    paths-ignore:
+      - '.gitattributes'
+      - '.gitignore'
+      - 'HEADER*'
+      - 'LICENSE*'
+      - '**.md'
+      - 'REUSE.toml'
   pull_request:
-  workflow_dispatch:
+    paths-ignore:
+      - '.gitattributes'
+      - '.gitignore'
+      - 'HEADER*'
+      - 'LICENSE*'
+      - '**.md'
+      - 'REUSE.toml'
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -25,7 +42,7 @@ jobs:
       - name: Build all subprojects
         run: ./gradlew build
 
-      - name: Upload Build Artifacts
+      - name: Upload build artifacts
         uses: actions/upload-artifact@v7
         with:
           name: mod-jars
