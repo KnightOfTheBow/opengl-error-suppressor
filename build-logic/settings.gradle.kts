@@ -1,4 +1,5 @@
 dependencyResolutionManagement {
+    @Suppress("UnstableApiUsage")
     repositories.mavenCentral()
     versionCatalogs {
         create("libs") {

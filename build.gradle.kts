@@ -18,6 +18,7 @@ license {
 
     tasks {
         register("sources") {
+            @Suppress("UnstableApiUsage")
             files.from(layout.projectDirectory.asFileTree.matching {
                     include("**/src/**")
                     exclude("**/build/**", "**/.gradle/**")
